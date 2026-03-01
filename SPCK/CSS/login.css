@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #790000, #ff0000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    width: 400px;
+}
+
+.login-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-box h2 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.login-field input {
+    width: 93%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.login-field button {
+    width: 100%;
+    padding: 10px;
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-field button:hover {
+    background-color: #b71c1c;
+}
+
+.huhi {
+    width: 900px;
+    cursor: pointer;
+}
+
+.ronaldovdwc img {
+    position: fixed;
+    width: 60px;
+    cursor: pointer;
+    left: 23px;
+    top: 20px;
+}
+
+.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  transform: translateY(-2px);
+}

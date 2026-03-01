@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our shopping centre</title>
+    <link rel="stylesheet" href="/SPCK/CSS/shopping.css">
+</head>
+<body>
+    <header>
+    <h1>Manchester United Fan Shop 🔴</h1>
+    <div class="cart">
+      🛒 Cart items: <span id="cartCount">0</span>
+    </div>
+  </header>
+
+  <div class="products">
+    <div class="product">
+      <img src="">
+      <h3>Home Jersey 2025/2026</h3>
+      <p>Price: $78</p>
+      <button onclick="addToCart()">Added</button>
+    </div>
+
+
+    <div class="product">
+      <img src="">
+      <h3>Away Jersey 2025/2026</h3>
+      <p>Price: $80</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="">
+      <h3>Third Jersey 2025/2026</h3>
+      <p>Price: $80</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="">
+      <h3>Manchester United Ball</h3>
+      <p>Price: $35</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="">
+      <h3>Manchester United hat</h3>
+      <p>Price: $18</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="">
+      <h3>Manchester United winter jacket</h3>
+      <p>Price: $35</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="">
+      <h3>MU Scarf</h3>
+      <p>Price: $20</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  </div>
+</body>
+
+ <script>
+    let cart = 0;
+
+    function addToCart() {
+      cart++;
+      document.getElementById("cartCount").innerText = cart;
+      alert("Item added to cart! 🔴");
+    }
+  </script>
+
+</html>
+

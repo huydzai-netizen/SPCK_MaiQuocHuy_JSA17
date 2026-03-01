@@ -1,0 +1,92 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #5c0000, #ff0000);
+color: #ffffff;
+}
+
+
+.header {
+text-align: center;
+padding: 50px 20px;
+background: radial-gradient(circle, #ff1a1a, #7a0000);
+}
+
+
+.header h1 {
+font-size: 40px;
+margin-bottom: 10px;
+}
+
+.about {
+max-width: 800px;
+margin: auto;
+padding: 30px 20px;
+text-align: center;
+}
+
+
+.about h2 {
+color: #ffd700;
+margin-bottom: 10px;
+}
+
+
+.values {
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+flex-wrap: wrap;
+}
+
+
+.card {
+width: 220px;
+background: rgba(0, 0, 0, 0.55);
+padding: 20px;
+border-radius: 14px;
+text-align: center;
+box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+
+.card h3 {
+color: #ffd700;
+margin-bottom: 8px;
+}
+
+
+.activities {
+max-width: 700px;
+margin: auto;
+padding: 20px;
+}
+
+
+.activities h2 {
+text-align: center;
+color: #ffd700;
+}
+
+
+.activities ul {
+list-style: none;
+padding: 0;
+}
+
+
+.activities li {
+background: rgba(0, 0, 0, 0.5);
+margin: 12px 0;
+padding: 14px;
+border-radius: 10px;
+}
+
+.siuiu img {
+    position: fixed;
+    width: 70px;
+    cursor: pointer;
+    left: 23px;
+    top: 20px;
+}

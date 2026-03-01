@@ -1,0 +1,77 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #8b0000, #ff0000);
+color: white;
+}
+
+
+.header {
+text-align: center;
+padding: 40px 20px;
+}
+
+
+.header h1 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+
+
+.players {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+padding: 20px;
+}
+
+
+.card {
+background: rgba(0, 0, 0, 0.5);
+width: 220px;
+padding: 15px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+width: 100%;
+height: 260px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+
+.card h2 {
+margin: 12px 0 6px;
+}
+
+
+.card span {
+display: inline-block;
+margin-top: 8px;
+font-weight: bold;
+color: #ffd700;
+}
+
+
+.footer {
+text-align: center;
+padding: 15px;
+background: rgba(0, 0, 0, 0.6);
+margin-top: 20px;
+}
+
+.ronaldovdwc img {
+    position: fixed;
+    width: 60px;
+    cursor: pointer;
+    left: 23px;
+    top: 20px;
+}

@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0b0b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-container {
+    width: 390px;
+    margin: 80px auto;
+    background-color: #c70101;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+}
+
+h1 {
+    text-align: center;
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+label {
+    color: white;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 15px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #000000;
+    color: #ffd700;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1a1a1a;
+}
+
+.ronaldovdwc img {
+    position: fixed;
+    width: 60px;
+    cursor: pointer;
+    left: 23px;
+    top: 20px;
+}
